@@ -1,0 +1,204 @@
+
+/* =================================
+   NAKSHATHIRAA PORTFOLIO
+   PURPLE & BLACK THEME
+================================= */
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0B0812,
+        #171022,
+        #211333
+    );
+    color: #FFFFFF;
+    line-height: 1.7;
+}
+
+/* NAVIGATION BAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0B0812;
+    border-bottom: 1px solid #49315F;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #C084FC;
+    font-size: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: #FFFFFF;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C084FC;
+}
+
+/* ALL SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+/* HOME SECTION */
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 48px;
+    color: #C084FC;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    font-size: 27px;
+    color: #E9D5FF;
+    margin-bottom: 15px;
+}
+
+#home p {
+    color: #C4B5D0;
+    max-width: 650px;
+    font-size: 17px;
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #C084FC
+    );
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 22px #8B5CF6;
+}
+
+/* ABOUT, SKILLS AND CONTACT */
+#about,
+#skills,
+#contact {
+    background: #171022;
+    margin: 25px 5%;
+    padding: 45px;
+    border: 1px solid #49315F;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+#about:hover,
+#skills:hover,
+#contact:hover {
+    border-color: #A855F7;
+    box-shadow: 0 0 20px #8B5CF633;
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    color: #C084FC;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPHS */
+section p {
+    color: #D1C5DC;
+    font-size: 16px;
+}
+
+/* LINKS */
+a {
+    transition: 0.3s;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0B0812;
+    color: #C084FC;
+    border-top: 1px solid #49315F;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home h2 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    #about,
+    #skills,
+    #contact {
+        margin: 15px 0;
+        padding: 25px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+
