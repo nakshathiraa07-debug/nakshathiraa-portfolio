@@ -13,7 +13,7 @@ From this folder, run either:
 
 ## Host
 
-Upload the whole folder (index.html + assets/) to any static host:
+Upload the whole folder (index.html, styles.css + assets/) to any static host:
 Netlify (drag and drop), Vercel, GitHub Pages, Cloudflare Pages.
 
 ## Notes
